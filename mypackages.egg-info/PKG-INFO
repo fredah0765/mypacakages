@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: mypackages
+Version: 0.1
+Summary: EDSA Python package for top n items in an array.
+Home-page: https://github.com/EDSA/mypackages
+Author: Fredah; RDS
+Author-email: fredahnjagih15@gmail.com
+License: MIT
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
+
+# mypackages
+This library was created as an example of how to publish your own Python package.
+
+# How to install
+...
+
